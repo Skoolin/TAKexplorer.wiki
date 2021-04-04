@@ -1,6 +1,8 @@
-Welcome to the TAKexplorer wiki!
+# Welcome to the TAKexplorer wiki!
 
 In this Wiki I try to index all commonly played openings.
+
+# 1-1 Openings
 
 ## adjacent games
 
