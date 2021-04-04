@@ -1,0 +1,39 @@
+Welcome to the TAKexplorer wiki!
+
+In this Wiki I try to index all commonly played openings.
+
+## adjacent games
+
+- **1. a6 a1 2. c3 c4 3. d3 d4** the Center Game
+  - **4. e4** the East Center Game
+  - **4. b3** the West Center Game
+- **1. a6 a1 2. c2** the Knights Move
+  - **2. ... c3 3. d2**
+
+## opposite games
+
+- **1. a6 f1 2. d3 d4 3. c3 c4** the Opposite Center Game
+  - **4. e2 b4**
+  - **4. e3 e4** East OCG
+    - **4. ... b3 5. e4 e5** 
+  - **4. b3 b4 5. e3** West OCG
+    - **5. ... Cd2**
+    - **4. ... e3 5. b4**
+      - **5. ... b5 6. Cc5 e4 7. d2**
+- **1. a6 f1 2. d3 e2**
+
+# 1-2 openings
+
+- **1. a2 a1** 1-2 corner brawl
+  - **2. b2**
+
+## opposite 1-2
+
+## close-adjacent 1-2
+
+## far-adjacent 1-2
+
+- **1. a2 f1 2. e1 c4 3. d1 d4 4. b2 e2** white delayed playing for the center to get a really really strong east corner, starting to invade the black west corner
+  - **5. b1 a1 6. e4** now white has two strong rows and black is on the defensive even though he owns the center.
+
+
