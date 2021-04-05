@@ -10,8 +10,9 @@ In this Wiki I try to index all commonly played openings.
   - **4. e4** the East Center Game
   - **4. b3** the West Center Game
 - **1. a6 a1 2. c2** the Knights Move
-  - **2. ... c3 3. d2 d3 4. b2 b3 5. e2** closed, main line
-    - **3. ... c4** closed, 3. ... c4
+  - **2. ... c3 3. d2** closed
+    - **3. ... d3 4. b2 b3 5. e2** [[main line|Closed-Knight's-Move-Opening]]
+    - **3. ... c4**
   - **2. ... b2 3. c3**
 
 ## opposite games
