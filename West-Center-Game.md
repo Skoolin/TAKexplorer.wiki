@@ -9,4 +9,4 @@
 
 ## early intruder: 1. a6 a1 2. c3 c4 3. d3 d4 4. b3 d2
 
-## east counter: 1. a6 a1 2. c3 c4 3. d3 d4 5. b3 e3
+## east counter: 1. a6 a1 2. c3 c4 3. d3 d4 4. b3 e3
