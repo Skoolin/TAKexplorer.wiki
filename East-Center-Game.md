@@ -1,7 +1,7 @@
 # East Center Game
 
 ## main line: 1. a6 a1 2. c3 c4 3. d3 d4 4. e3 b4
-- **5. e4 b3** IDK what to call it, but seems to favor black with it's strong west side.  
+- **5. e4 b3**  
   - If white continues play on the east side, **Cf4** is strong because it defends the attack
 while working on a road threat.  
   - If white tries to work on the west side with moves like 
