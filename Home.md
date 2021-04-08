@@ -7,7 +7,7 @@ In this Wiki I try to index all commonly played openings.
 ## adjacent games
 
 - **1. a6 a1 2. c3 c4 3. d3 d4** the Center Game
-  - **4. e4** the East Center Game
+  - **4. e3** the [[East Center Game|East-Center-Game]]
   - **4. b3** the [[West Center Game|West-Center-Game]]
 - **1. a6 a1 2. c2** the Knight's Move
   - **2. ... c3 3. d2** [[closed Knight's Move|Closed-Knight's-Move]]
