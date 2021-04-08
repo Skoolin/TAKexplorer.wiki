@@ -15,7 +15,7 @@ In this Wiki I try to index all commonly played openings.
     - **3. ... c4**
   - **2. ... b2 3. c3**
 - **1. a6 a1 2. c3 d3**
-  - **2. c4 d4** [[Two Group Defense|Two-Group-Defense]]
+  - **2. c4 d4** [[Two Groups Defense|Two-Groups-Defense]]
   - **2. d4 c4**
   - **2. c2 c4**
 
