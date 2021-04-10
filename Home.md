@@ -14,6 +14,10 @@ In this Wiki I try to index all commonly played openings.
     - **3. ... d3 4. b2 b3 5. e2** [[main line|Closed-Knight's-Move-Main-Line]]
     - **3. ... c4**
   - **2. ... b2 3. c3**
+- **1. a6 a1 2. d3**
+  - **2. ... c3 3. d4 d3 4. d2** [[Two Groups Attack|Two-Groups-Attack]]
+  - **2. ... d4 3. c3 c4** transposes to the Center Game
+  - **2. ... d4 3. Cc3**
 - **1. a6 a1 2. c3 d3**
   - **3. c4 d4** [[Two Groups Defense|Two-Groups-Defense]]
   - **3. c2 c4**
