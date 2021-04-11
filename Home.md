@@ -34,6 +34,11 @@ In this Wiki I try to index all commonly played openings.
     - **4. ... e3 5. b4**
       - **5. ... b5 6. Cc5 e4 7. d2**
 - **1. a6 f1 2. d3 e2**
+- **1. a6 f1 2. d2** Opposite Knight's Move
+  - **2. ... c4 3. d4** [[regular variations|Opposite-Knight's-Move]]
+  - **2. ... d3 3. c2 c3** [[Closed Opposite Knight's Move|Closed-Opposite-Knight's-Move]]
+  - **2. ... c3 3. d3**
+  - **2. ... d4**
 
 # 1-2 openings
 

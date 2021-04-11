@@ -18,7 +18,7 @@ At some point Black will usually try to connect his corner stone (the second "gr
 
 ## 4. c2 line: 1. a6 a1 2. c3 d3 3. c4 d4 4. c2 d5
 
-White grabs their key c2 square, holding his momentum and also strengthening their corner. In these positions, Black usually places their Capstone a little further south (b2 or b3) as their corner is not under attack. 
+White grabs their key c2 square, holding his momentum and also strengthening their corner. In these positions, Black usually places their Capstone further south (b2 or b3) as their corner is not under attack.
 
 - **5. c5 Cb3**
 White took the key c5 square on Black's side of the board. The Capstone is placed on b3 because White often goes for horizontal road threats on the second rank. The Capstone watches over both of them.
